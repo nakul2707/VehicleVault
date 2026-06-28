@@ -1,63 +1,278 @@
-# Vehicle Vault 🚗💨
+# 🚗 VehicleVault
 
-Vehicle Vault is a premium, mobile-first, dark automotive-themed web application designed to help users track their vehicles, manage fuel & other expenses, log detailed service histories, log odometer readings, and set timely reminders. 
+> **An AI-powered full-stack vehicle management platform that combines Bluetooth-assisted trip tracking, GPS distance monitoring, automated odometer updates, expense management, service history, smart reminders, and vehicle analytics into one modern application.**
 
-## Features
+---
 
-- **Auth System**: Email/password signup, login, and secure password resets powered directly by Supabase Auth.
-- **Multiple Vehicles Support**: Add multiple vehicles, upload photos, set custom specs (Brand, Model, Year, Color, Fuel Type, Transmission, Reg Number), and select a primary vehicle.
-- **Interactive Switcher**: Instantly switch vehicles from the top menu or dashboard.
-- **Odometer Logger**: Track mileage, add notes, log odometer correction entries, and check chronological mileage history.
-- **Service History**: Log maintenance tasks (General, Oil Change, Tyre, Brake, AC, etc.) with dates, cost, workshop name, parts notes, and next service projections.
-- **Expense Tracker**: Categorized expenses (Fuel, Service, Repair, Toll, Insurance, Parking, etc.) with detailed charts (recharts) showing monthly breakdowns and category pies.
-- **Reminders Manager**: Stay on top of Insurance renewals, PUC tests, services, and road tax with active priority indicators.
-- **User Profile**: Custom avatars (with Supabase Storage upload), contact number updates, and account management.
+## 📌 Overview
 
-## Tech Stack
+VehicleVault is a modern vehicle intelligence platform built to simplify vehicle ownership and maintenance management.
 
-- **Core**: React 18, TypeScript, Vite
-- **Router**: React Router DOM v6
-- **Styling**: Vanilla CSS (Premium design system tokens, responsive mobile-first shell)
-- **Database, Auth & Storage**: Supabase (Serverless PostgreSQL database with row-level security)
-- **Visuals**: Recharts (for expense summaries), Lucide React (icons)
+The application enables users to manage multiple vehicles, monitor mileage, track fuel and maintenance expenses, maintain service records, receive timely reminders, and gain valuable insights through analytics. It also incorporates a Bluetooth-assisted trip tracking workflow with automatic odometer update logic and an AI-powered assistant for intelligent vehicle recommendations.
 
-## Quick Start
+Built using **React.js**, **TypeScript**, **Supabase**, **PostgreSQL**, **Vite**, and **Gemini AI**, VehicleVault provides a secure, scalable, and responsive experience across devices.
 
-### 1. Prerequisite - Supabase Database Setup
+---
 
-1. Create a free account at [Supabase](https://supabase.com).
-2. Create a new project.
-3. Open the **SQL Editor** in Supabase and paste the contents of the `supabase/schema.sql` file. Run the script to initialize tables, row-level security (RLS) policies, storage buckets (`vehicle-images` and `avatars`), and triggers.
+# ✨ Features
 
-### 2. Environment Configuration
+## 🔐 Authentication & Security
 
-1. In the root directory, rename `.env.example` to `.env`.
-2. Fill in your Supabase Project URL and API Key:
-   ```env
-   VITE_SUPABASE_URL=https://your-project-id.supabase.co
-   VITE_SUPABASE_ANON_KEY=your-anon-public-key-here
-   ```
+- Secure authentication using Supabase Auth
+- Email & Password Sign Up / Login
+- Password Reset
+- User-specific data isolation
+- Secure cloud database storage
 
-### 3. Install and Run Locally
+---
 
-1. Open a terminal inside the project directory:
-   ```bash
-   cd vehicle-vault
-   ```
-2. Install npm packages:
-   ```bash
-   npm install
-   ```
-3. Start the Vite local development server:
-   ```bash
-   npm run dev
-   ```
-4. Open the link displayed in the terminal (typically `http://localhost:5173`) in your browser.
+## 🚘 Multi-Vehicle Management
 
-### 4. Build for Production
+- Add and manage multiple vehicles
+- Store vehicle specifications
+- Upload vehicle images
+- Set a primary vehicle
+- Separate records for every vehicle
 
-To create a optimized static production bundle:
-```bash
-npm run build
+---
+
+## 📡 Smart Trip Tracking
+
+- Bluetooth-assisted trip tracking workflow
+- GPS distance monitoring
+- Automatic trip detection logic
+- Intelligent odometer update workflow
+- Reduced manual mileage entry
+- Improved mileage accuracy
+
+---
+
+## 📈 Odometer Management
+
+- Automatic mileage synchronization
+- Manual odometer updates
+- Historical mileage records
+- Mileage correction support
+- Vehicle usage analytics
+
+---
+
+## 💰 Expense Management
+
+- Fuel expense tracking
+- Service expense management
+- Repair expense tracking
+- Toll & Parking expense tracking
+- Insurance expense tracking
+- Monthly expense reports
+- Expense categorization
+- Interactive charts and analytics
+
+---
+
+## 🔧 Service History
+
+- Complete maintenance records
+- Service history timeline
+- Workshop information
+- Service notes
+- Repair cost tracking
+- Upcoming maintenance planning
+
+---
+
+## ⏰ Smart Reminder System
+
+- Insurance renewal reminders
+- Service due reminders
+- PUC renewal reminders
+- Road tax reminders
+- Priority-based notifications
+
+---
+
+## 🤖 AI Assistant
+
+Powered by **Gemini AI**
+
+- Vehicle maintenance recommendations
+- Intelligent vehicle insights
+- Context-aware assistance
+- Future-ready AI integration
+
+---
+
+## 👤 User Profile
+
+- Profile management
+- Avatar upload
+- Contact information updates
+- Account management
+
+---
+
+## 📊 Analytics Dashboard
+
+- Monthly expense analysis
+- Mileage trends
+- Vehicle usage statistics
+- Expense category visualization
+- Interactive reports
+
+---
+
+## 📱 User Experience
+
+- Mobile-first responsive design
+- Premium dark theme UI
+- Fast and lightweight interface
+- Clean dashboard
+- Optimized user workflow
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React.js
+- TypeScript
+- Vite
+- React Router DOM
+
+## Backend
+
+- Supabase
+- PostgreSQL
+- Supabase Authentication
+- Supabase Storage
+
+## Data Visualization
+
+- Recharts
+
+## AI
+
+- Gemini AI
+
+## UI
+
+- Lucide React
+- Custom Responsive CSS
+
+---
+
+# 📂 Project Structure
+
 ```
-The output files will be created in the `dist/` directory, ready to be hosted on Netlify, Vercel, or GitHub Pages.
+vehicle-vault/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── hooks/
+│   ├── services/
+│   ├── utils/
+│   └── assets/
+│
+├── supabase/
+│   └── schema.sql
+│
+├── .env.example
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.ts
+```
+
+---
+
+# ⚙️ Environment Variables
+
+Create a `.env` file in the project root.
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+---
+
+# 🚀 Installation
+
+### Clone Repository
+
+```bash
+git clone https://github.com/nakul2707/VehicleVault.git
+```
+
+### Move into Project
+
+```bash
+cd VehicleVault
+```
+
+### Install Dependencies
+
+```bash
+npm install
+```
+
+### Start Development Server
+
+```bash
+npm run dev
+```
+
+The application will run at:
+
+```
+http://localhost:5173
+```
+
+---
+
+# 🗄 Database Setup
+
+1. Create a Supabase account.
+2. Create a new Supabase project.
+3. Open the SQL Editor.
+4. Execute:
+
+```
+supabase/schema.sql
+```
+
+5. Configure the `.env` file.
+6. Run the application.
+
+---
+
+# 📋 Major Modules
+
+| Module | Description |
+|---------|-------------|
+| Authentication | Secure Login & Signup |
+| Vehicle Management | Manage Multiple Vehicles |
+| Trip Tracking | Bluetooth-assisted trip tracking workflow |
+| Odometer Logger | Mileage Tracking |
+| Expense Tracker | Fuel & Maintenance Expenses |
+| Service History | Complete Maintenance Records |
+| Reminder System | Smart Notifications |
+| Analytics Dashboard | Reports & Insights |
+| AI Assistant | Gemini-powered recommendations |
+
+---
+
+# 🎯 Future Enhancements
+
+- Real OBD-II Bluetooth integration
+- Live GPS tracking
+- Fuel efficiency prediction using Machine Learning
+- Predictive maintenance recommendations
+- AI-powered vehicle health scoring
+- Cloud synchronization
+- PDF report generation
+- Push notifications
